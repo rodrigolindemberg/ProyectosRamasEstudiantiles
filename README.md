@@ -3,7 +3,7 @@
 Todo está hecho en JavaScript: la página corre en el navegador y el corte mensual corre con Node.js en GitHub Actions.
 No hay servidor, base de datos, Python ni dependencias que instalar.
 
-Cada vez que alguien abre la página, el dashboard consulta vTools y se actualiza solo.
+Cada vez que alguien  abre la página, el dashboard consulta vTools y se actualiza solo.
 
 ## Cómo obtiene los datos
 

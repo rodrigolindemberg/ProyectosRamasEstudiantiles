@@ -1,0 +1,156 @@
+tipo,rol,spoid,fecha,titulo,asistentes,asist_ieee,asist_invitados,reportado,virtual,categoria,url
+TOP,,CH09019,2025-12-13,Premiación IEEE ComSoc Perú,25,20,5,1,0,Nontechnical,https://events.vtools.ieee.org/m/529343
+TOP,,CH09020,2025-12-16,IA: Núcleo de una StartUp digital de eficiencia energética,13,12,1,1,1,Technical,https://events.vtools.ieee.org/m/522331
+TOP,,CH09090,2025-12-11,ICALTER 2025 – 5th International Conference - 11th to 13th December,150,150,0,1,0,Technical,https://events.vtools.ieee.org/m/530484
+TOP,,CH09360,2026-02-24,CAS Chapter Chair Meeting – IEEE Region 9,0,0,0,0,1,Technical,https://events.vtools.ieee.org/m/547867
+TOP,,CH09388,2026-03-06,EMBS Day – National Biomedical Engineering Dialogue and Student Chapter Presentation,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/548860
+TOP,,CH09441,2025-12-19,Mesa de trabajo: Ecosistemas Regionales de Innovación,39,4,35,1,1,Technical,https://events.vtools.ieee.org/m/530183
+TOP,,CH09507,2026-10-21,Coloquios IEEE Nano Peru - Octubre 2026,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/586742
+TOP,,LM90721,2026-10-16,IEEE YP Career Readiness Week 2026!,35,30,5,1,0,Professional,https://events.vtools.ieee.org/m/594472
+TOP,,R90721,2026-07-04,Panel “Stories of Purpose-Driven Leadership: Inspiring Women in STEM”,40,25,15,1,1,Professional,https://events.vtools.ieee.org/m/596321
+TOP,,SBA01301,2026-07-04,CONEXIONES QUE TE IMULSAN - IEEE WIE,24,13,11,1,0,Nontechnical,https://events.vtools.ieee.org/m/580145
+TOP,,SBA03221,2026-08-07,Ingeniería de Prompts: Domina la IA y Aprende a Crear Prompts Efectivos,122,4,118,1,1,Technical,https://events.vtools.ieee.org/m/571453
+TOP,,SBA03241,2026-10-22,RUTAS STEM,90,10,80,1,0,Technical,https://events.vtools.ieee.org/m/595954
+TOP,,SBA11731S,2026-04-22,VOLUNTARIADO MENTORIAS SEMANALES SIGHT IEEE UNSAAC 2026 - ABRIL Y MAYO,0,0,0,0,0,Humanitarian,https://events.vtools.ieee.org/m/558887
+TOP,,SBA12001,2026-03-08,HAZla por tu playa - Jornada de limpieza de Playas,0,0,0,0,0,Humanitarian,https://events.vtools.ieee.org/m/564553
+TOP,,SBA17421,2026-06-26,Cyber Odyssey,96,64,32,1,1,Technical,https://events.vtools.ieee.org/m/567430
+TOP,,SBA21571,2026-06-05,DATA SCIENCE con PYTHON desde cero - SESION 1,68,4,64,1,1,Technical,https://events.vtools.ieee.org/m/574978
+TOP,,SBA37031,2026-04-18,"Webinar ""Importancia del voluntariado en tu formación profesional""",25,15,10,1,1,Professional,https://events.vtools.ieee.org/m/597053
+TOP,,SBA60381,2026-05-25,Technology Week – INNOVA 2026!!!,105,18,87,1,1,Professional,https://events.vtools.ieee.org/m/561565
+TOP,,SBA60621,2026-03-28,"Charla Informativa: “Mujeres que transforman la ingeniería: Formación, investigación y liderazgo”",15,7,8,1,0,Professional,https://events.vtools.ieee.org/m/560459
+TOP,,SBA63761,2026-10-21,AI in Action: A hands-on workshop on space rocket flight simulators for children (WIE-STAR).,102,2,100,1,0,Pre-U STEM Program,https://events.vtools.ieee.org/m/590392
+TOP,,SBA64265,2026-05-15,STEAM HER FUTURE,52,12,40,1,0,Pre-U STEM Program,https://events.vtools.ieee.org/m/570980
+TOP,,SBC01301,2026-05-21,SIMPOSIO TITIKAKA ENERGÉTICO 2026,215,15,200,1,0,Professional,https://events.vtools.ieee.org/m/565807
+TOP,,SBC01301B,2026-04-25,WEBINAR DE OPERACIÓN Y MANTENIMIENTO EN CENTRALES HIDROELECTRICAS,40,10,30,1,1,Technical,https://events.vtools.ieee.org/m/595979
+TOP,,SBC01301C,2026-05-16,Taller: Aprende control de versiones y trabajo colaborativo con un GitHub Campus Expert.,93,9,84,1,1,Technical,https://events.vtools.ieee.org/m/558303
+TOP,,SBC03221A,2026-05-07,TeleWeek 2026 - Día 4: Redes y Telemática (Congreso Internacional de Telecomunicaciones),352,52,300,1,1,Technical,https://events.vtools.ieee.org/m/594547
+TOP,,SBC03221B,2026-10-30,LA DECANATRÓN UNMSM – 2DA EDICIÓN,230,30,200,1,0,Nontechnical,https://events.vtools.ieee.org/m/594446
+TOP,,SBC03221D,2026-02-25,Webinar: “Mantenimiento de bushings capacitivos”,133,28,105,1,1,Technical,https://events.vtools.ieee.org/m/596565
+TOP,,SBC03221E,2026-05-01,EMBS Podcast: Oportunidades y Ciencias Aeroespaciales con Nataly Rojas,10005,5,10000,1,1,Nontechnical,https://events.vtools.ieee.org/m/572885
+TOP,,SBC03221F,2026-04-18,"IAS MIWC: Operation, Regulation, and Quality in Power Systems",52,26,26,1,1,Technical,https://events.vtools.ieee.org/m/558211
+TOP,,SBC03221G,2026-07-06,CIS AI & Data Summit 2026,68,8,60,1,0,Technical,https://events.vtools.ieee.org/m/567312
+TOP,,SBC03221H,2026-06-23,"Marte y la Nueva Frontera Tecnológica: Radiación, Robótica y Exploración",0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/565508
+TOP,,SBC03221K,2026-03-06,MUJERES QUE IMPULSAN LA INGENIERÍA Y EL DESARROLLO STEM,0,0,0,0,1,Professional,https://events.vtools.ieee.org/m/546602
+TOP,,SBC03221L,2026-04-06,SPS Fundamentals & Innovations: Eligiendo el hardware correcto,92,12,80,1,1,Technical,https://events.vtools.ieee.org/m/552724
+TOP,,SBC03221M,2026-04-08,Primera Jornada de Integración CAS UNMSM 2026,13,3,10,1,0,Nontechnical,https://events.vtools.ieee.org/m/553590
+TOP,,SBC03241,2026-04-30,Descubriendo el mundo de la robótica,44,5,39,1,0,Pre-U STEM Program,https://events.vtools.ieee.org/m/572674
+TOP,,SBC03241A,2026-10-29,Jueves Cultural con AESS PUCP: Feria de Proyectos y Stand Informativo,58,7,51,1,0,Humanitarian,https://events.vtools.ieee.org/m/589641
+TOP,,SBC03241C,2026-01-20,Conversatorio Matemático,1020,20,1000,1,0,Technical,https://events.vtools.ieee.org/m/569716
+TOP,,SBC03241G,2026-03-16,Hackathon PASKA 2026-Objetivos de Desarrollo Sostenible,400,100,300,1,1,Technical,https://events.vtools.ieee.org/m/555440
+TOP,,SBC03241L,2026-05-25,IEEE MTT-S BPC Workshop Peru Applied Microwaves: Connecting Academia and Industry,247,69,178,1,0,Technical,https://events.vtools.ieee.org/m/589642
+TOP,,SBC03241N,2026-09-10,"Stand de Robótica Marina y Divulgación Tecnológica en la Semana de Mecatrónica (""Semana Morada"")",44,4,40,1,0,Nontechnical,https://events.vtools.ieee.org/m/594829
+TOP,,SBC03243,2026-07-24,Dragon Sphere Origins: Cyber Challenge,165,15,150,1,0,Professional,https://events.vtools.ieee.org/m/596765
+TOP,,SBC04201C,2026-03-04,Innova Tech Week,22,22,0,1,0,Professional,https://events.vtools.ieee.org/m/557252
+TOP,,SBC05821A,2026-07-24,COSINEM II EDICION : MESA REDONDA,60,30,30,1,0,Professional,https://events.vtools.ieee.org/m/571251
+TOP,,SBC05821B,2026-08-27,Handshake COMSOC 2026,62,29,33,1,1,Technical,https://events.vtools.ieee.org/m/580279
+TOP,,SBC05821C,2026-05-05,Reunión de la situación del capítulo,0,0,0,0,0,Administrative,https://events.vtools.ieee.org/m/558510
+TOP,,SBC05821D,2026-03-22,1° edición de Branch Connect – BioInnovate,55,9,46,1,1,Technical,https://events.vtools.ieee.org/m/550192
+TOP,,SBC05821E,2025-12-13,Chocolatada 2025,360,10,350,1,0,Nontechnical,https://events.vtools.ieee.org/m/522123
+TOP,,SBC05821F,2026-06-13,Load shedding: la última linea de defensa contra el colapso de los sistemas eléctricos modernos,32,4,28,1,1,Professional,https://events.vtools.ieee.org/m/561773
+TOP,,SBC05821H,2026-03-20,Entrevista de los directores de RAS UNI,0,0,0,0,1,Humanitarian,https://events.vtools.ieee.org/m/549878
+TOP,,SBC05821K,2026-09-19,Code & Impact — Demo Day CIS UNI,85,4,81,1,0,Technical,https://events.vtools.ieee.org/m/596811
+TOP,,SBC07491,2026-09-24,Impulsa tu perfil en Ingeniería: Conoce los beneficios de la Rama IEEE,0,0,0,0,1,Professional,https://events.vtools.ieee.org/m/582104
+TOP,,SBC07491A,2026-04-15,"Mantenimiento Inteligente en la Industria 4.0: tecnologías, monitoreo predictivo y aplicaciones reales en la industria",14,9,5,1,1,Technical,https://events.vtools.ieee.org/m/555236
+TOP,,SBC08771A,2026-04-23,CCNA ITN - 7ma Clase,14,7,7,1,1,Technical,https://events.vtools.ieee.org/m/558324
+TOP,,SBC08771B,2026-06-24,TALLER DE SOLDADURA EN TARJETAS ELECTRÓNICAS THT,20,0,20,1,0,Professional,https://events.vtools.ieee.org/m/563128
+TOP,,SBC08771D,2025-11-28,Sistema de Utilización en Media Tensión: Consideraciones de Diseño,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/518278
+TOP,,SBC08771E,2026-01-05,“Sistema de Utilización en Media Tensión: Consideraciones de Diseño”,0,0,0,0,0,Technical,https://events.vtools.ieee.org/m/588756
+TOP,,SBC11731B,2026-04-24,Ponencia Técnica: Auditoría Operativa para Ingenieros,195,15,180,1,0,Professional,https://events.vtools.ieee.org/m/557206
+TOP,,SBC11731E,2025-12-03,II Planning Meeting – Proposal to Host IEEE LatinCom 2026,5,5,0,1,1,Administrative,https://events.vtools.ieee.org/m/538631
+TOP,,SBC11731I,2025-12-19,GIVING SMILEEES 2026 - Humanitarian activity,160,20,140,1,0,Humanitarian,https://events.vtools.ieee.org/m/535734
+TOP,,SBC12001A,2025-12-12,RAS TECSUP - Participación en la premiación de IEEE RAS PERÜ,40,30,10,1,0,Nontechnical,https://events.vtools.ieee.org/m/522631
+TOP,,SBC12001C,2026-08-03,PUNTO DE PARTIDA,40,10,30,1,0,Technical,https://events.vtools.ieee.org/m/579352
+TOP,,SBC12001D,2026-02-14,Segunda Reunión de Organización y Planificación Estratégica – Capítulo IEEE Tecsup N.° 1,25,10,15,1,1,Administrative,https://events.vtools.ieee.org/m/563759
+TOP,,SBC14431C,2026-10-29,MAGICTECH 2026 – Robotics Fair: Halloween Edition,20,5,15,1,0,Technical,https://events.vtools.ieee.org/m/595987
+TOP,,SBC14431F,2025-11-27,Build with AI: Taller de Inteligencia Artificial Generativa,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/515995
+TOP,,SBC17421F,2026-09-25,TEMS NEXT – Construye tu camino profesional.,26,21,5,1,0,Technical,https://events.vtools.ieee.org/m/586975
+TOP,,SBC21571,2026-06-24,DESEMPEÑO DE AISLADORES EN ZONAS DE EXTREMA CONTAMINACIÓN - 40 AÑOS DE EXPERIENCIA EN EL PERÚ,89,15,74,1,1,Technical,https://events.vtools.ieee.org/m/596715
+TOP,,SBC21571F,2026-06-11,Essential Week 2026 - Día 3 y 4 - Semana de Fundamentos de Telecomunicaciones,67,18,49,1,1,Technical,https://events.vtools.ieee.org/m/596802
+TOP,,SBC21571G,2026-02-20,Soluciones FLUKE para Análisis de la Calidad Eléctrica,20,5,15,1,0,Technical,https://events.vtools.ieee.org/m/540245
+TOP,,SBC2157E,2026-03-22,BIOINNOVATE,22,10,12,1,1,Technical,https://events.vtools.ieee.org/m/550204
+TOP,,SBC37031,2026-10-14,Taller de Comunicaciones Inalámbricas con USRP y SDR,35,8,27,1,0,Technical,https://events.vtools.ieee.org/m/583927
+TOP,,SBC37031B,2026-07-18,Dominando las Líneas Planares en PCB: Desde las conexiones básicos hasta Canales de comunicación avanzados,20,6,14,1,0,Technical,https://events.vtools.ieee.org/m/567565
+TOP,,SBC60381,2026-04-25,GitHub Copilot Dev Days,0,0,0,0,0,Technical,https://events.vtools.ieee.org/m/558470
+TOP,,SBC60381A,2026-10-15,Zentrix: Jornada de Robótica y Creatividad,0,0,0,0,0,Pre-U STEM Program,https://events.vtools.ieee.org/m/596695
+TOP,,SBC60381C,2026-11-02,Encuentro Andino de Ciberseguridad 2026 - Day 1: Cloud Security,166,39,127,1,1,Technical,https://events.vtools.ieee.org/m/590872
+TOP,,SBC60381D,2026-08-28,NEURALIA 2026 – Congreso Estudiantil de Neurociencia y Bioingeniería,150,40,110,1,0,Technical,https://events.vtools.ieee.org/m/594407
+TOP,,SBC60381F,2026-10-03,Taller de Soldadura: Corazón LED,25,5,20,1,0,Technical,https://events.vtools.ieee.org/m/596748
+TOP,,SBC60381J,2026-11-05,"Taller ""Cómo aprender a aprender"" - Colegio María Reina",37,1,36,1,0,Technical,https://events.vtools.ieee.org/m/592847
+TOP,,SBC60621A,2026-03-02,FUNDAMENTOS DE DISEÑO Y EVALUACION DE PLANO ELECTRICOS EN EDIFICACIONES,64,4,60,1,1,Professional,https://events.vtools.ieee.org/m/549535
+TOP,,SBC60621B,2026-03-09,"“Investigación en Control y Aplicaciones en Manipuladores, Drones, Exoesqueletos y Robótica Suave”",49,8,41,1,0,Professional,https://events.vtools.ieee.org/m/551353
+TOP,,SBC60621C,2025-12-20,"CHOCOLATADA: ""LLEVA ALEGRÍA: APADRINA A UN NIÑO""",105,5,100,1,0,Humanitarian,https://events.vtools.ieee.org/m/520517
+TOP,,SBC63761A,2025-12-06,FERIA TECNOLÓGICA RAS UTP,60,10,50,1,0,Technical,https://events.vtools.ieee.org/m/548033
+TOP,,SBC63761D,2025-12-02,CONSTRUCCIÓN DE UN PARQUE EÓLICO EN EL PERÚ,54,4,50,1,1,Technical,https://events.vtools.ieee.org/m/546024
+TOP,,SBC63761E,2026-05-25,Second Edition - Frontiers of Biomedical Engineering: The Future of Health Driven by Technology,234,95,139,1,1,Technical,https://events.vtools.ieee.org/m/568883
+TOP,,SBC64001A,2026-05-02,TALLER DE ELECTRONICA BASICA,0,0,0,0,0,Technical,https://events.vtools.ieee.org/m/573727
+TOP,,SBC662711,2026-11-07,DLT Neeli Prasad - WORLDS IN THE MAKING: CRAFTING THE METAVERSE FUTURE,35,27,8,1,0,Technical,https://events.vtools.ieee.org/m/593487
+TOP,,SBC66271B,2026-10-29,"MTT Week PERU 2026 – Innovación en Telecomunicaciones, Espacio y RF",85,15,70,1,1,Technical,https://events.vtools.ieee.org/m/576578
+TOP,,STB01301,2026-04-30,Roadshow IEEE UNAP Puno,66,24,42,1,0,Professional,https://events.vtools.ieee.org/m/558220
+TOP,,STB03221,2026-07-02,ENGINEERING AMBASSADOR 3RA EDICIÓN - DÍA 1,470,47,423,1,0,Technical,https://events.vtools.ieee.org/m/593702
+TOP,,STB03241,2026-11-18,ISC 2026 – Ceremonia de Clausura y Premiaciones,194,44,150,1,0,Professional,https://events.vtools.ieee.org/m/596560
+TOP,,STB05821,2026-10-06,"Jhon Lennar Romero Carhuapuma, embajador de IEEE Day 2026",0,0,0,0,1,Nontechnical,https://events.vtools.ieee.org/m/596875
+TOP,,STB11477,2026-08-03,IEEE UPCH at the International Book Fair 2026: Biomedical Innovation and Virtual Reality,0,0,0,0,0,Technical,https://events.vtools.ieee.org/m/587688
+TOP,,STB12001,2026-01-20,Convocatoria de Voluntarios,51,22,29,1,1,Nontechnical,https://events.vtools.ieee.org/m/592449
+TOP,,STB21571,2026-11-02,15° Simposio Nacional de Tecnología (SINATEC),160,40,120,1,0,Technical,https://events.vtools.ieee.org/m/596601
+TOP,,STB37031,2026-05-30,Confraternización de Rama General IEEE-UNSA,25,5,20,1,0,Nontechnical,https://events.vtools.ieee.org/m/561770
+TOP,,STB40501,2026-06-26,PLANEAMIENTO Y EFICIENCIA: EL CAMINO A LA RENTABILIDAD,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/578971
+TOP,,STB60209374,2026-09-18,Technical Visit to ISAREP Socabaya Substation – Arequipa,35,5,30,1,0,Technical,https://events.vtools.ieee.org/m/589411
+TOP,,STB60211650,2026-11-07,Huánuco Resiliente 2035,30,8,22,1,0,Pre-U STEM Program,https://events.vtools.ieee.org/m/593101
+TOP,,STB60381,2026-06-19,Potencia tu Carrea con IA,110,10,100,1,1,Technical,https://events.vtools.ieee.org/m/563665
+TOP,,STB60621,2025-12-10,Feria de Convocatoria de nuevos miembros 2025,73,23,50,1,0,Nontechnical,https://events.vtools.ieee.org/m/527718
+TOP,,STB63761,2026-05-30,Reunión Mensual de Ramas - Mayo 2026,201,133,68,1,0,Technical,https://events.vtools.ieee.org/m/589790
+TOP,,STB64001,2026-03-15,CONOCE EL IEEEXTREME: REQUISITOS RETOS Y EXPERIENCIAS,87,35,52,1,1,Nontechnical,https://events.vtools.ieee.org/m/548867
+TOP,,STB64265,2026-04-11,ASAMBLEA GENERAL 2026-01,60,60,0,1,0,Nontechnical,https://events.vtools.ieee.org/m/572789
+TOP,,STB64612,2025-11-24,Explorando IEEE,70,30,40,1,1,Technical,https://events.vtools.ieee.org/m/517507
+TOP,,STB66271,2025-12-12,Compartir Navideño del Departamento de Ingeniería Eléctrica y Electrónica (DIEE),46,6,40,1,0,Nontechnical,https://events.vtools.ieee.org/m/523937
+TOP,,WE90721,2026-09-28,Curso Java (Básico - Intermedio),90,60,30,1,1,Technical,https://events.vtools.ieee.org/m/596911
+TOP,,YP90021,2026-08-25,Robotics in Action: robótica educativa en el Colegio Bilingüe Cecilia Porras – Cartagena de Indias,260,10,250,1,0,Humanitarian,https://events.vtools.ieee.org/m/576181
+RMR,organiza,SBC2157B,2024-12-14,REUNIÓN MENSUAL DE RAMAS UNMSM DICIEMBRE 2024,30,20,10,1,0,Professional,https://events.vtools.ieee.org/m/454858
+RMR,organiza,STB03221,2024-12-14,RMR DICIEMBRE IEEE UNMSM,50,40,10,1,0,Nontechnical,https://events.vtools.ieee.org/m/465228
+OTRA,organiza,STB03221,2025-04-23,DIA 1 - REUNION CASUAL DE RAMAS,58,45,13,1,1,Administrative,https://events.vtools.ieee.org/m/514520
+OTRA,organiza,WE90721,2025-04-23,[WIE Perú] Reunión Colaborativa de Ramas - RcR 2025,64,57,7,1,1,Administrative,https://events.vtools.ieee.org/m/485073
+OTRA,organiza,STB03221,2025-04-24,DIA 2 - REUNION CASUAL DE RAMAS,72,47,25,1,1,Administrative,https://events.vtools.ieee.org/m/514522
+OTRA,organiza,WE90721,2025-04-24,[WIE Perú] Reunión Colaborativa de Ramas - RcR 2025,64,57,7,1,1,Administrative,https://events.vtools.ieee.org/m/485075
+OTRA,organiza,STB03221,2025-04-25,DIA 3 - REUNION CASUAL DE RAMAS,78,51,27,1,1,Administrative,https://events.vtools.ieee.org/m/514525
+OTRA,organiza,WE90721,2025-04-25,[WIE Perú] Reunión Colaborativa de Ramas - RcR 2025,64,57,7,1,1,Administrative,https://events.vtools.ieee.org/m/485076
+OTRA,organiza,STB03221,2025-04-26,DIA 4 - REUNION CASUAL DE RAMAS,81,49,32,1,0,Administrative,https://events.vtools.ieee.org/m/514528
+OTRA,organiza,WE90721,2025-04-26,[WIE Perú] Reunión Colaborativa de Ramas - RcR 2025,57,57,0,1,0,Administrative,https://events.vtools.ieee.org/m/485077
+RMR,organiza,STB14431,2025-05-23,RMR Mayo: Reunión Mensual de Ramas en UTEC,0,0,0,0,0,Nontechnical,https://events.vtools.ieee.org/m/527890
+RMR,organiza,STB05821,2025-07-26,Reunión Mensual de Ramas Julio 2025,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/536427
+RMR,organiza,STB12001,2025-07-26,RMR - Habilidades Blandas,180,150,30,1,0,Technical,https://events.vtools.ieee.org/m/496370
+RMR,organiza,STB12001,2025-07-26,RMR-Presentación por el SAC Perú,180,150,30,1,0,Technical,https://events.vtools.ieee.org/m/496188
+RNR,participación,SBC11419,2025-08-18,Participacion en Reunion Nacional de Ramas,0,0,0,0,0,Technical,https://events.vtools.ieee.org/m/504382
+RNR,organiza,SBC04201C,2025-08-19,REUNION NACIONAL DE RAMAS – DIA 02,63,63,0,1,0,Nontechnical,https://events.vtools.ieee.org/m/515561
+RMR,organiza,STB21571,2025-08-23,RMR AGOSTO,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/536387
+RMR,organiza,STB08771,2025-10-04,Reunión Mensual de Ramas - Septiembre,90,40,50,1,0,Technical,https://events.vtools.ieee.org/m/514495
+RMR,organiza,STB03221,2025-10-25,REUNION MENSUAL DE RAMAS,64,35,29,1,0,Professional,https://events.vtools.ieee.org/m/514532
+RMR,organiza,STB16851,2025-10-25,REUNIÓN MENSUAL DE RAMAS - OCTUBRE,22,7,15,1,0,Nontechnical,https://events.vtools.ieee.org/m/515175
+RMR,organiza,STB63761,2025-11-22,Reunión Mensual de Ramas Noviembre,19,6,13,1,0,Nontechnical,https://events.vtools.ieee.org/m/527028
+RNR,organiza,STB01301,2025-12-18,REUNIÓN NACIONAL DE RAMAS-AREQUIPA,35,30,5,1,0,Nontechnical,https://events.vtools.ieee.org/m/526395
+RMR,preparación,SBC12001C,2026-03-24,Junta Directiva N.o 04 –Coordinación de Entrega de Polos ComSoc y Organización de la Reunion mensual de Ramas,15,10,5,1,1,Nontechnical,https://events.vtools.ieee.org/m/555685
+RMR,participación,SBC12001A,2026-03-28,RAS TECSUP - Participación en RMR IEEE organizada por Tecsup,0,0,0,0,0,Administrative,https://events.vtools.ieee.org/m/580154
+RMR,organiza,YP90021,2026-03-28,RMR Marzo 2026,43,31,12,1,0,Technical,https://events.vtools.ieee.org/m/560029
+RMR,preparación,STB05821,2026-04-10,Reunión de coordinación entre IEEE UNI e IEEE UNMSM sobre Reunión Mensual de Ramas,0,0,0,0,1,Professional,https://events.vtools.ieee.org/m/558067
+RMR,participación,SBC63761A,2026-05-30,PARTICIPACIÓN REUNIÓN MENSUAL DE RAMAS MAYO,0,0,0,0,0,Professional,https://events.vtools.ieee.org/m/563065
+RMR,organiza,STB63761,2026-05-30,Reunión Mensual de Ramas - Mayo 2026,201,133,68,1,0,Technical,https://events.vtools.ieee.org/m/589790
+RMR,organiza,STB01301,2026-06-26,REUNION MENSUAL DE RAMAS JUNIO,61,42,19,1,1,Nontechnical,https://events.vtools.ieee.org/m/579979
+RMR,organiza,YP90021,2026-06-26,"RMR III Ponencia - Conversatorio Virtual: Voces IEEE: Experiencias de Voluntariado, Liderazgo Estudiantil y Desarrollo Profesional",60,45,15,1,1,Nontechnical,https://events.vtools.ieee.org/m/596595
+RMR,organiza,YP90021,2026-06-26,IV Ponencia Virtual: Redes Industriales en Minería RMR Junio 2026,45,34,11,1,1,Technical,https://events.vtools.ieee.org/m/596333
+RMR,organiza,STB05821,2026-07-31,Reunión Mensual de Ramas IEEE – Julio 2026,0,0,0,0,1,Technical,https://events.vtools.ieee.org/m/596854
+RNR,organiza,STB12001,2026-08-10,"Asistentes en, Reunión Nacional de Ramas IEEE 2026",6,6,0,1,0,Technical,https://events.vtools.ieee.org/m/594541
+RNR,organiza,WE90721,2026-08-10,"Reunión Nacional de Ramas Perú La Fórmula IEEE: CONEXIONES, OPORTUNIDADES E IMPACTO",35,25,10,1,0,Nontechnical,https://events.vtools.ieee.org/m/568882
+RNR,organiza,STB12001,2026-08-11,"Asistentes en, Reunión Nacional de Ramas IEEE 2026",6,6,0,1,0,Technical,https://events.vtools.ieee.org/m/594544
+RMR,participación,SBC12001C,2026-09-26,Participantes de la reunión mensual de ramas UNAC,15,5,10,1,0,Nontechnical,https://events.vtools.ieee.org/m/587371
+RMR,organiza,STB21571,2026-09-26,RMR Setiembre 2026 - Ponencia 7,54,30,24,1,0,Nontechnical,https://events.vtools.ieee.org/m/596566
+RMR,organiza,STB21571,2026-09-26,RMR Setiembre 2026 - Ponencia 6,60,30,30,1,0,Nontechnical,https://events.vtools.ieee.org/m/596564
+RMR,organiza,STB21571,2026-09-26,RMR Setiembre 2026 - Ponencia 5,75,38,37,1,0,Nontechnical,https://events.vtools.ieee.org/m/596561
+RMR,organiza,STB21571,2026-09-26,RMR Setiembre 2026 - Ponencia 4,75,38,37,1,0,Nontechnical,https://events.vtools.ieee.org/m/596532
+RMR,organiza,STB21571,2026-09-26,RMR Setiembre 2026 - Ponencia 3,75,38,37,1,0,Nontechnical,https://events.vtools.ieee.org/m/596529
+RMR,organiza,STB21571,2026-09-26,RMR Setiembre 2026 - Ponencia 2,75,38,37,1,0,Nontechnical,https://events.vtools.ieee.org/m/596525
+RMR,organiza,STB21571,2026-09-26,RMR Setiembre 2026 - Ponencia 1,80,40,40,1,0,Nontechnical,https://events.vtools.ieee.org/m/596509
+RMR,organiza,STB21571,2026-09-26,Reunión Mensual de Ramas - Setiembre 2026,60,50,10,1,0,Nontechnical,https://events.vtools.ieee.org/m/595818
+RMR,organiza,WE90721,2026-09-26,"RMR Setiembre: Presentación ""Todos podemos ser WIE: Liderazgo sin etiquetas""",25,20,5,1,0,Professional,https://events.vtools.ieee.org/m/597107
+RMR,organiza,SBC60381J,2026-11-06,": Taller ""Aprender a aprender"" - Reunión Mensual de Ramas UPC",15,5,10,1,0,Technical,https://events.vtools.ieee.org/m/592950
+RMR,participación,SBC12001C,2026-11-07,Participación de IEEE TECSUP en la RMR – UPC Monterrico,25,15,10,1,0,Nontechnical,https://events.vtools.ieee.org/m/593946
+RMR,organiza,STB03241,2026-11-07,Reunión Mensual de Ramas (RMR) PUCP – UPC 2026,33,27,6,1,0,Technical,https://events.vtools.ieee.org/m/596404
+RMR,organiza,WE90721,2026-11-07,RMR Noviembre: Panel de experiencias IEEE,21,10,11,1,0,Professional,https://events.vtools.ieee.org/m/597126

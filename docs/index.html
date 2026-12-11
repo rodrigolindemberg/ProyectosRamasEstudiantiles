@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actividad IEEE Sección Perú</title>
+<style>
+  :root {
+    --font-anthropic-sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --font-anthropic-serif: Georgia, Cambria, "Times New Roman", serif;
+    --color-fg: #1b2430; --color-fg-muted: #5f6b76; --color-bg: #ffffff; --color-panel: #f6f8fa; --color-border-line: #dde3e9;
+    --color-ok: #1f8a4c; --color-warn: #b7791f; --color-bad: #c0392b;
+    --cds-chart-grid: #e6eaee; --cds-chart-muted: #c3ccd5; --cds-chart-axis: #a5afb9; --cds-text-secondary: #5f6b76;
+    --cds-surface-popover: #ffffff; --cds-border: #dde3e9; --cds-shadow-popover: 0 6px 20px rgba(0,0,0,.12);
+    --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 16px; --cds-gap-lg: 24px; --cds-gap-xl: 32px;
+    --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 18px; --cds-pad-xl: 24px; --cds-radius: 12px;
+    --cds-font-size-caption: 13px; --cds-font-size-body: 15px; --cds-font-size-heading: 18px; --cds-font-size-title: 30px; --cds-font-weight-medium: 600;
+    --v2-serie-0: #00629b; --v2-serie-1: #e5a823; --v2-serie-2: #2e8b57; --v2-serie-3: #8e5fbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-fg: #e8ecf0; --color-fg-muted: #a0aab4; --color-bg: #15191e; --color-panel: #1e242b; --color-border-line: #333c46;
+      --color-ok: #4cc38a; --color-warn: #e5a823; --color-bad: #ef6b5e;
+      --cds-chart-grid: #2b333c; --cds-chart-muted: #4a5561; --cds-chart-axis: #5d6873; --cds-text-secondary: #a0aab4;
+      --cds-surface-popover: #232a32; --cds-border: #3a444f; --cds-shadow-popover: 0 6px 20px rgba(0,0,0,.5);
+      --v2-serie-0: #4aa3df;
+    }
+  }
+  html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-body); }
+  #dash-root { max-width: 1280px; margin: 0 auto; padding: 24px 20px 40px; }
+  .dash-select { font: inherit; color: var(--color-fg); background-color: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 8px; padding: 6px 10px; }
+  .dash-skeleton { color: transparent !important; background: var(--color-border-line); border-radius: 6px; animation: sk 1.2s ease-in-out infinite alternate; }
+  @keyframes sk { from { opacity: .5; } to { opacity: 1; } }
+  .host-estado { max-width: 1280px; margin: 0 auto; padding: 10px 20px 0; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .host-estado i { width: 9px; height: 9px; border-radius: 50%; background: var(--cds-chart-muted); display: inline-block; }
+  .host-estado[data-o="vivo"] i, .host-estado[data-o="cache"] i { background: var(--color-ok); }
+  .host-estado[data-o="corte"] i { background: var(--color-warn); }
+  .host-estado[data-o="cargando"] i { background: var(--v2-serie-0); animation: sk .8s ease-in-out infinite alternate; }
+  .host-estado button { font: inherit; cursor: pointer; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); border-radius: 999px; padding: 3px 12px; }
+  .host-estado button[disabled] { opacity: .5; cursor: default; }
+</style>
+</head>
+<body>
+<div class="host-estado" id="host-estado" data-o="cargando" role="status" aria-live="polite">
+  <i aria-hidden="true"></i><span id="host-msg">Consultando vTools…</span>
+  <button type="button" id="host-actualizar" disabled>Actualizar ahora</button>
+</div>
+<div id="dash-root"></div>
+
+<!-- Configuración: para otra sección cambia el código y la hora local -->
+<script>window.V2_CONFIG = { seccion: 'R90721', utcOffsetHoras: -5, cacheHoras: 6 };</script>
+<script src="d3.min.js"></script>
+<script src="runtime.js"></script>
+<script src="vivo.js"></script>
+<script>
+(async () => {
+  const root = document.getElementById('dash-root');
+  const est = document.getElementById('host-estado'), msg = document.getElementById('host-msg'), btn = document.getElementById('host-actualizar');
+  const estado = (o, t) => { est.dataset.o = o; msg.textContent = t; };
+  const fmtFecha = (iso) => { const [y, m, d] = String(iso).slice(0, 10).split('-'); return `${+d} ${['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][+m - 1]} ${y}`; };
+  const texto = async (f) => { const r = await fetch(f, { cache: 'no-cache' }); if (!r.ok) throw new Error(f + ': ' + r.status); return r.text(); };
+
+  // 1. el dashboard (mismo HTML que en Claude) y sus scripts
+  const html = await texto('dashboard.html');
+  root.innerHTML = html.replace(/<script[^>]*src="[^"]*"[^>]*><\/script>/g, '').replace(/<meta[^>]*>/g, '');
+  dashHost.setDefaults({ meses: '12' });
+  dashHost.setLoading(['unidades', 'historico', 'destacados', 'corte', 'ubicaciones', 'departamentos']);
+  for (const s of ['calc.js', 'ui.js']) { const el = document.createElement('script'); el.textContent = await texto(s); document.body.appendChild(el); }
+  dashHost.redrawAll();
+
+  // 2. el último corte guardado: se muestra de inmediato y sirve de respaldo
+  const [unidades, historico, destacados, ubicaciones, corte, departamentos] = await Promise.all([
+    texto('datos/unidades.csv').then(d3.csvParse), texto('datos/historico_unidad.csv').then(d3.csvParse),
+    texto('datos/eventos_destacados.csv').then(d3.csvParse), texto('datos/ubicaciones.csv').then(d3.csvParse),
+    texto('datos/corte.csv').then(d3.csvParse), texto('datos/departamentos.json').then(JSON.parse),
+  ]);
+  const guardado = { unidades, historico, destacados, corte };
+  const poner = (d) => { Object.entries(d).forEach(([k, v]) => dashHost.setSource(k, v)); dashHost.update(); };
+  dashHost.setSource('ubicaciones', ubicaciones); dashHost.setSource('departamentos', departamentos);
+  poner(guardado);
+
+  // 3. datos en vivo de vTools
+  const vivo = async (forzar) => {
+    btn.disabled = true; estado('cargando', 'Consultando vTools…');
+    const r = await V2Vivo.cargar(guardado, { forzar });
+    poner(r.datos);
+    const c = r.datos.corte[0] || {};
+    if (r.origen === 'corte') estado('corte', `No se pudo consultar vTools: ${r.error}. Se muestran los datos del último corte guardado (${fmtFecha(c.fecha_corte)}).`);
+    else estado(r.origen, `Datos de vTools al ${fmtFecha(c.fecha_corte)}, ${c.hora_corte}${r.origen === 'cache' ? ' (consulta reciente guardada en este navegador)' : ''}. Oficiales del corte del ${fmtFecha(r.info.oficialesDe)}.`);
+    btn.disabled = false;
+  };
+  btn.addEventListener('click', () => vivo(true));
+  await vivo(false);
+})().catch((e) => {
+  console.error(e);
+  document.getElementById('host-msg').textContent = 'No se pudo cargar el dashboard: ' + e.message;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.v2 { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.v2 h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 4px; }
+.v2 h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 4px; }
+.v2 h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 6px; }
+.v2 .take { margin: 0 0 var(--cds-gap-md); color: var(--color-fg-muted); line-height: 1.5; }
+.v2 .take b, .v2 .take span[data-source] { color: var(--color-fg); font-weight: 600; }
+.v2 .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.v2 .bar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); align-items: center; justify-content: space-between; margin: 0 0 var(--cds-gap-md); }
+.v2 .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.v2 .tabs button { font: inherit; cursor: pointer; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg-muted); border-radius: 999px; padding: 6px 14px; }
+.v2 .tabs button[aria-selected="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+.v2 .per { display: inline-flex; gap: 8px; align-items: center; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.v2 .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); margin: 0 0 var(--cds-gap-md); min-width: 0; }
+.v2 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.v2 .grid2 > .card { margin: 0; }
+.v2 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: var(--cds-gap-md); margin: 0 0 var(--cds-gap-md); }
+.v2 .kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); min-width: 0; }
+.v2 .kpi .k { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: block; }
+.v2 .kpi .v { font-family: var(--font-anthropic-serif); font-size: 2rem; line-height: 1.15; display: block; font-variant-numeric: tabular-nums; }
+.v2 .kpi .c { font-size: var(--cds-font-size-caption); display: block; min-height: 1.2em; }
+.v2 .up { color: var(--color-ok); } .v2 .dn { color: var(--color-bad); } .v2 .eq { color: var(--color-fg-muted); }
+.v2 .chart { position: relative; min-height: 240px; }
+.v2 .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.v2 .chart text { fill: var(--cds-text-secondary); font-size: 11px; }
+.v2 .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: 8px; padding: 6px 10px; font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 5; }
+.v2 .lgd { display: flex; gap: 16px; flex-wrap: wrap; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 6px 0 0; }
+.v2 .lgd i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.v2 ul.concl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.v2 ul.concl li { border-left: 3px solid var(--color-border-line); padding: 4px 0 4px 10px; line-height: 1.45; }
+.v2 ul.concl li.ok { border-left-color: var(--color-ok); } .v2 ul.concl li.warn { border-left-color: var(--color-warn); } .v2 ul.concl li.bad { border-left-color: var(--color-bad); }
+.v2 .tw { overflow-x: auto; }
+.v2 table.t { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.v2 table.t th { text-align: left; color: var(--color-fg-muted); font-weight: 500; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.v2 table.t td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--color-border-line); vertical-align: middle; }
+.v2 table.t .r { text-align: right; }
+.v2 table.t tbody tr.click { cursor: pointer; }
+.v2 table.t tbody tr.click:hover td { background: color-mix(in srgb, var(--color-fg) 5%, transparent); }
+.v2 .pill { display: inline-block; padding: 1px 9px; border-radius: 999px; border: 1px solid var(--color-border-line); font-size: .74rem; white-space: nowrap; }
+.v2 .pill.Alta { border-color: var(--color-bad); color: var(--color-bad); } .v2 .pill.Media { border-color: var(--color-warn); color: var(--color-warn); }
+.v2 .pill.Baja { color: var(--color-fg); } .v2 .pill.ok { border-color: var(--color-ok); color: var(--color-ok); }
+.v2 .ctl { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 0 0 var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.v2 .prio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: var(--cds-gap-sm); margin: 0 0 var(--cds-gap-md); }
+.v2 .prio button { font: inherit; text-align: left; cursor: pointer; background: var(--color-panel); color: var(--color-fg); border: 1px solid var(--color-border-line); border-left: 6px solid var(--p-c); border-radius: var(--cds-radius); padding: 10px 14px; }
+.v2 .prio button[aria-pressed="true"] { outline: 2px solid var(--p-c); }
+.v2 .prio b { display: block; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 1.8rem; }
+.v2 .prio span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.v2 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.v2 .chip { font: inherit; font-size: var(--cds-font-size-caption); cursor: pointer; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); border-radius: 999px; padding: 3px 10px; }
+.v2 .chip[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); }
+.v2 .seg { display: flex; flex-direction: column; gap: 8px; }
+.v2 .sr { border: 1px solid var(--color-border-line); border-left: 5px solid var(--p-c); border-radius: var(--cds-radius); padding: 10px 14px; background: var(--color-bg); }
+.v2 .sr .h { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.v2 .sr .h b { font-size: 1rem; }
+.v2 .sr .h .go { margin-left: auto; }
+.v2 .sr .al { margin: 6px 0; display: flex; flex-wrap: wrap; gap: 5px; }
+.v2 .sr .ac { font-size: var(--cds-font-size-caption); line-height: 1.45; }
+.v2 .lnk { font: inherit; font-size: var(--cds-font-size-caption); cursor: pointer; border: 0; background: none; color: var(--color-fg); text-decoration: underline; padding: 0; }
+.v2 .prof { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(15rem, 1fr); gap: var(--cds-gap-md) var(--cds-gap-lg); align-items: start; }
+.v2 .prof svg { width: 100%; height: auto; display: block; }
+.v2 .sc .v { font-family: var(--font-anthropic-serif); font-size: 2.4rem; line-height: 1.1; display: block; }
+.v2 .pl { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); }
+.v2 .pl li { display: flex; justify-content: space-between; gap: 10px; }
+.v2 .strip { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; margin: 6px 0 2px; }
+.v2 .strip div { text-align: center; font-size: .62rem; color: var(--color-fg-muted); }
+.v2 .strip i { display: block; height: 22px; border-radius: 4px; font-style: normal; font-size: .7rem; font-weight: 700; line-height: 22px; color: var(--color-fg); border: 1px solid var(--color-border-line); }
+.v2 .strip i.z { border-style: dashed; color: transparent; }
+.v2 .map { position: relative; min-height: 320px; }
+.v2 .map svg { width: 100%; height: auto; display: block; }
+.v2 .map path { cursor: pointer; stroke: var(--color-bg); stroke-width: .8; }
+.v2 .map path.sel { stroke: var(--color-fg); stroke-width: 2; }
+.v2 a { color: inherit; text-decoration: underline; text-decoration-color: var(--color-border-line); }
+.v2 .ctl h2 { color: var(--color-fg); margin: 0; }
+.v2 .ac { font-size: var(--cds-font-size-caption); line-height: 1.45; }
+.v2 .ac b { font-weight: 600; }
+.v2 details.def { margin-top: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; }
+.v2 details.def summary { cursor: pointer; }
+@media (max-width: 760px) { .v2 .prof { grid-template-columns: 1fr; } }
+@media print { .v2 .tabs, .v2 .per { display: none; } .v2 section.pg { break-before: page; } }
+</style>
+
+<div class="v2">
+  <h1 id="titulo">Actividad IEEE Sección Perú · versión 2</h1>
+  <p class="take" id="takeaway">En el período elegido, <span data-draw="t-ramas" data-source="pulso" data-field="actual" data-where="indicador=ramas" class="dash-skeleton">—</span> de las ramas hicieron eventos y la Sección sumó <span data-draw="t-eventos" data-source="pulso" data-field="actual" data-where="indicador=eventos" class="dash-skeleton">—</span> eventos, <span data-draw="t-cambio">—</span> frente al período anterior.</p>
+
+  <div class="bar">
+    <nav class="tabs" role="tablist" aria-label="Secciones">
+      <button type="button" role="tab" data-tab="pulso" aria-selected="true">Pulso</button>
+      <button type="button" role="tab" data-tab="ramas" aria-selected="false">Ramas</button>
+      <button type="button" role="tab" data-tab="seguimiento" aria-selected="false">Seguimiento</button>
+      <button type="button" role="tab" data-tab="capitulos" aria-selected="false">Capítulos y grupos</button>
+      <button type="button" role="tab" data-tab="mapa" aria-selected="false">Mapa</button>
+    </nav>
+    <label class="per">Período
+      <select class="dash-select" id="v2-per" aria-label="Período">
+        <option value="12">Últimos 12 meses</option>
+        <option value="6">Últimos 6 meses</option>
+        <option value="3">Últimos 3 meses</option>
+      </select>
+    </label>
+  </div>
+
+  <!-- PULSO -->
+  <section class="pg" id="pulso">
+    <div class="kpis" id="kpis">
+      <div class="kpi"><span class="k">Ramas con eventos</span><span class="v dash-skeleton" data-draw="kpi" data-k="ramas" data-source="pulso" data-field="actual" data-where="indicador=ramas">—</span><span class="c" data-draw="kpic" data-k="ramas" data-source="pulso" data-field="cambio" data-where="indicador=ramas"></span></div>
+      <div class="kpi"><span class="k">Eventos</span><span class="v dash-skeleton" data-draw="kpi" data-k="eventos" data-source="pulso" data-field="actual" data-where="indicador=eventos">—</span><span class="c" data-draw="kpic" data-k="eventos" data-source="pulso" data-field="cambio" data-where="indicador=eventos"></span></div>
+      <div class="kpi"><span class="k">Asistentes reportados</span><span class="v dash-skeleton" data-draw="kpi" data-k="asistentes" data-source="pulso" data-field="actual" data-where="indicador=asistentes">—</span><span class="c" data-draw="kpic" data-k="asistentes" data-source="pulso" data-field="cambio" data-where="indicador=asistentes"></span></div>
+      <div class="kpi"><span class="k">Eventos con reporte de asistencia</span><span class="v dash-skeleton" data-draw="kpi" data-k="reporte" data-source="pulso" data-field="actual" data-where="indicador=reporte">—</span><span class="c" data-draw="kpic" data-k="reporte" data-source="pulso" data-field="cambio" data-where="indicador=reporte"></span></div>
+      <div class="kpi"><span class="k">Capítulos y grupos activos</span><span class="v dash-skeleton" data-draw="kpi" data-k="unidades" data-source="pulso" data-field="actual" data-where="indicador=unidades">—</span><span class="c" data-draw="kpic" data-k="unidades" data-source="pulso" data-field="cambio" data-where="indicador=unidades"></span></div>
+      <div class="kpi"><span class="k">Ramas en prioridad alta</span><span class="v dash-skeleton" data-draw="kpi" data-k="alta" data-source="pulso" data-field="actual" data-where="indicador=alta">—</span><span class="c">ver Seguimiento</span></div>
+    </div>
+    <div class="grid2">
+      <div class="card" id="card-mensual">
+        <h2>Eventos por mes</h2>
+        <p class="muted">Últimos 12 meses frente a los mismos meses del año anterior. Los meses del período elegido van en color.</p>
+        <div class="chart" data-draw="mensual" data-source="mensual2"></div>
+        <div class="lgd"><span><i style="background:var(--v2-c0)"></i>Este año</span><span><i style="background:var(--cds-chart-muted)"></i>Mismo mes del año anterior</span></div>
+      </div>
+      <div class="card" id="card-concl">
+        <h2>Tres cosas que mirar</h2>
+        <ul class="concl" data-draw="concl" data-source="ramas2 cambios"></ul>
+      </div>
+    </div>
+    <div class="card" id="card-rmr">
+      <h2>Reuniones de ramas (últimos 12 meses)</h2>
+      <p class="muted">Reunión Mensual de Ramas (RMR), Reunión Nacional (RNR) y reuniones colaborativas, según lo registrado en vTools por quien la organiza.</p>
+      <div data-draw="rmr" data-source="rmr2"></div>
+    </div>
+  </section>
+
+  <!-- RAMAS -->
+  <section class="pg" id="ramas" hidden>
+    <div class="card" id="card-ramas">
+      <h2>Ramas estudiantiles</h2>
+      <p class="muted">Cada rama suma sus capítulos y grupos de afinidad. Elige una rama, o toca una fila, para ver su perfil.</p>
+      <div class="ctl"><label>Ver una rama <select class="dash-select" data-draw="rama-sel" aria-label="Rama"></select></label></div>
+      <div data-draw="perfil" data-source="ramas2 destacados"></div>
+      <div class="tw" data-draw="ramas-tabla"></div>
+    </div>
+  </section>
+
+  <!-- SEGUIMIENTO -->
+  <section class="pg" id="seguimiento" hidden>
+    <div class="card" id="card-seg">
+      <h2>A quién acompañar</h2>
+      <p class="muted">Cada rama se revisa con siete alertas. Prioridad alta: sin eventos, sin directiva y con poca actividad, o tres alertas o más. Toca una prioridad o una alerta para filtrar.</p>
+      <div class="prio" data-draw="prio" data-source="ramas2"></div>
+      <div class="ctl"><span>Alertas:</span><div class="chips" data-draw="alertas" data-source="ramas2"></div></div>
+      <div class="seg" data-draw="seg-lista" data-source="ramas2"></div>
+    </div>
+    <div class="card" id="card-cambios">
+      <h2>Cambios recientes</h2>
+      <p class="muted">Se activó: tuvo eventos en los últimos 2 meses y ninguno en los 3 anteriores. Se está apagando: tuvo eventos hace 4 a 6 meses y ninguno en los últimos 3.</p>
+      <div data-draw="cambios" data-source="cambios"></div>
+    </div>
+  </section>
+
+  <!-- CAPÍTULOS Y GRUPOS -->
+  <section class="pg" id="capitulos" hidden>
+    <div class="card" id="card-soc">
+      <h2>Capítulos técnicos y grupos de afinidad</h2>
+      <p class="muted">Sin elegir nada ves cada sociedad o grupo resumido. Elige uno para ver todas sus unidades, de la Sección y de cada rama.</p>
+      <div class="ctl"><label>Sociedad o grupo <select class="dash-select" data-draw="soc-sel" aria-label="Sociedad o grupo"></select></label></div>
+      <div class="tw" data-draw="soc-tabla" data-source="sociedades2 unidades2"></div>
+    </div>
+  </section>
+
+  <!-- MAPA -->
+  <section class="pg" id="mapa" hidden>
+    <div class="grid2">
+      <div class="card" id="card-mapa">
+        <h2>Eventos por departamento</h2>
+        <p class="muted">Más oscuro = más eventos de sus ramas. Cada punto es una rama, en el color de su prioridad. Toca un departamento.</p>
+        <div class="map" data-draw="mapa" data-source="regiones2 ramas2 departamentos"></div>
+      </div>
+      <div class="card" id="card-region">
+        <div data-draw="region" data-source="regiones2 ramas2"></div>
+      </div>
+    </div>
+  </section>
+
+  <details class="def">
+    <summary>Cómo se calcula cada número</summary>
+    <p>Los eventos, asistentes y reportes salen de vTools, contados por mes hasta el mes de la fecha de corte. Cada rama suma los eventos de la rama y de sus capítulos técnicos y grupos de afinidad. El período anterior tiene la misma duración que el elegido. Asistentes reportados cuenta solo eventos con reporte de asistencia. La directiva son los oficiales activos registrados en vTools y no tiene histórico, por eso no se compara con el período anterior.</p>
+  </details>
+</div>
+<script src="ui.js"></script>

@@ -1,0 +1,35 @@
+name: Actualizar corte guardado
+
+# El dashboard consulta vTools en vivo cada vez que se abre. Este proceso mensual guarda un corte completo
+# (con los oficiales de cada unidad, que vTools pidió consultar una vez al mes como máximo) y el historial
+# de meses antiguos. Ese corte se usa para los oficiales y como respaldo si vTools no responde.
+# Corre el día 1 de cada mes a las 06:13 (hora de Lima = 11:13 UTC), o a mano desde la pestaña Actions.
+on:
+  schedule:
+    - cron: '13 11 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-corte
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Corte mensual desde vTools (eventos, unidades y oficiales; unos 30 minutos)
+        run: node scripts/corte.mjs docs/datos
+      - name: Publicar los cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add docs/datos
+          if git diff --cached --quiet; then echo "Sin cambios"; else git commit -m "Corte $(date -u +%Y-%m-%d)"; git push; fi
